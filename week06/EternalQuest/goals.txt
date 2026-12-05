@@ -1,0 +1,3 @@
+0
+Simple Goal: eat | eat on time | 40 | False
+Eternal Goal: pray | pray daily | 30
