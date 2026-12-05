@@ -65,7 +65,12 @@ public class GoalManager
     }
     public void DisplayPlayerInfo()
     {
+        int level = (_score / 300) + 1;
+        int pointsToLevelUp = 300 - (_score % 300);
+
         Console.WriteLine($"You have {_score} points.");
+        Console.WriteLine($"Level: {level}");
+        Console.WriteLine($"Points needed to level up: {pointsToLevelUp}");
     }
     
     public void ListGoalNames()
